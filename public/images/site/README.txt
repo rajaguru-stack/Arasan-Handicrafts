@@ -17,23 +17,7 @@ displays a built-in maroon-and-gold fallback visual.
    - Recommended size: 1400 x 900 px (workshop or craftsmen photo)
    - Used in: About (/about) "Our Story" section
 
-3. craft-temple-umbrellas.jpg
-   - Recommended size: 900 x 700 px
-   - Used in: Home "Our Craft" tile 1
-
-4. craft-chariot-decorations.jpg
-   - Recommended size: 900 x 700 px
-   - Used in: Home "Our Craft" tile 2
-
-5. craft-fur-velvet-fabrics.jpg
-   - Recommended size: 900 x 700 px
-   - Used in: Home "Our Craft" tile 3
-
-6. craft-decorative-materials.jpg
-   - Recommended size: 900 x 700 px
-   - Used in: Home "Our Craft" tile 4
-
-7. cta-gopuram.jpg
+4. cta-gopuram.jpg
    - Recommended size: 1200 x 600 px (gopuram silhouette or temple photo)
    - Used in: Home bottom CTA banner
 

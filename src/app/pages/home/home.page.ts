@@ -397,44 +397,6 @@ import { SeoService } from '../../services/seo.service';
       </div>
     </section>
 
-    <!-- 4. OUR CRAFT (4 image tiles: 2 cols mobile, 4 cols desktop) -->
-    <section class="bg-white bg-crafted-grain py-12 sm:py-16 border-t border-gold/25">
-      <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 space-y-10">
-        <app-section-heading
-          [eyebrow]="site.homeCopy.craftEyebrow"
-          [title]="site.homeCopy.craftHeading"
-          align="center"
-          [sideLines]="true"
-        />
-
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-          @for (tile of site.homeCopy.craftTiles; track tile.slot) {
-            <a
-              appReveal
-              [revealDelay]="$index * 70"
-              routerLink="/our-craft"
-              [queryParams]="{ category: tile.categoryMatch }"
-              class="group flex flex-col rounded-2xl border border-gold/45 bg-white shadow-xs overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-[0_14px_34px_-12px_rgba(215,175,41,0.45)]"
-            >
-              <div class="aspect-[9/7] w-full overflow-hidden bg-maroon">
-                <app-site-image
-                  [slot]="tile.slot"
-                  [alt]="tile.title"
-                  fallbackVariant="maroon-gold"
-                  imgClass="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-              </div>
-              <div class="bg-white px-3.5 py-3 sm:px-4 sm:py-3.5 text-center border-t border-gold/25">
-                <h3 class="font-display text-base sm:text-lg font-bold text-maroon group-hover:text-gold-deep transition-colors">
-                  {{ tile.title }}
-                </h3>
-              </div>
-            </a>
-          }
-        </div>
-      </div>
-    </section>
-
     <!-- 5. FEATURED PRODUCTS FROM PRODUCTS FOLDER (8-item grid) -->
     <section class="bg-ivory bg-crafted-grain py-12 sm:py-16 border-t border-gold/25">
       <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6">
@@ -606,7 +568,7 @@ export class HomePageComponent {
     this.seo.update({
       title: 'Home — Quality is our uniqueness',
       description:
-        'Arasan Handicrafts (அரசன் ஹேண்டிகிராப்ஸ்) — Traditional temple decorations, premium fabrics, and handcrafted heritage.',
+        'Arasan Handicrafts (அரசன் ஹேண்டிஃக்ராப்ட்ஸ்) — Traditional temple decorations, premium fabrics, and handcrafted heritage.',
     });
   }
 

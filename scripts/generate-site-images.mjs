@@ -32,10 +32,6 @@ const SLOTS = [
   },
   { key: 'about-fabric', baseName: 'about-fabric', defaultWidth: 1400, defaultHeight: 900, maxWidth: 1400 },
   { key: 'about-story', baseName: 'about-story', defaultWidth: 1400, defaultHeight: 900, maxWidth: 1400 },
-  { key: 'craft-temple-umbrellas', baseName: 'craft-temple-umbrellas', defaultWidth: 900, defaultHeight: 700, maxWidth: 900 },
-  { key: 'craft-chariot-decorations', baseName: 'craft-chariot-decorations', defaultWidth: 900, defaultHeight: 700, maxWidth: 900 },
-  { key: 'craft-fur-velvet-fabrics', baseName: 'craft-fur-velvet-fabrics', defaultWidth: 900, defaultHeight: 700, maxWidth: 900 },
-  { key: 'craft-decorative-materials', baseName: 'craft-decorative-materials', defaultWidth: 900, defaultHeight: 700, maxWidth: 900 },
   { key: 'cta-gopuram', baseName: 'cta-gopuram', defaultWidth: 1200, defaultHeight: 600, maxWidth: 1200 },
 ];
 
@@ -186,10 +182,6 @@ export type SiteImageSlot =
   | 'hero'
   | 'about-fabric'
   | 'about-story'
-  | 'craft-temple-umbrellas'
-  | 'craft-chariot-decorations'
-  | 'craft-fur-velvet-fabrics'
-  | 'craft-decorative-materials'
   | 'cta-gopuram';
 
 export interface SiteImageVariant {

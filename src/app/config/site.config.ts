@@ -21,12 +21,6 @@ export interface SocialLinks {
   readonly youtube: string;
 }
 
-export interface CraftTileConfig {
-  readonly title: string;
-  readonly slot: SiteImageSlot;
-  readonly categoryMatch: string;
-}
-
 export interface GenerationItemConfig {
   readonly label: string;
   readonly title: string;
@@ -113,9 +107,6 @@ export interface SiteConfig {
     readonly aboutEyebrow: string;
     readonly aboutTeaserHeading: string;
     readonly aboutTeaserBody: string;
-    readonly craftEyebrow: string;
-    readonly craftHeading: string;
-    readonly craftTiles: readonly CraftTileConfig[];
     readonly customOrderNotice: {
       readonly eyebrow: string;
       readonly heading: string;
@@ -152,7 +143,7 @@ export interface SiteConfig {
 
 export const SITE_CONFIG: SiteConfig = {
   businessName: 'Arasan Handicrafts',
-  businessNameTa: 'அரசன் ஹேண்டிகிராப்ஸ்',
+  businessNameTa: 'அரசன் ஹேண்டிஃக்ராப்ட்ஸ்',
   tagline: 'Quality is our uniqueness',
   taglineTa: 'தரம் எங்களின் தனித்துவம்',
 
@@ -196,31 +187,6 @@ export const SITE_CONFIG: SiteConfig = {
     aboutTeaserHeading: 'Made with devotion.',
     aboutTeaserBody:
       'Arasan Handicrafts, Madurai, specializes in traditional temple decorations, premium fabrics and beautifully crafted materials.',
-
-    craftEyebrow: 'OUR CRAFT',
-    craftHeading: 'Our Craft. Your Tradition.',
-    craftTiles: [
-      {
-        title: 'Temple Umbrellas',
-        slot: 'craft-temple-umbrellas',
-        categoryMatch: 'Temple Umbrellas',
-      },
-      {
-        title: 'Chariot Decorations',
-        slot: 'craft-chariot-decorations',
-        categoryMatch: 'Chariot Decorations',
-      },
-      {
-        title: 'Fur & Velvet Fabrics',
-        slot: 'craft-fur-velvet-fabrics',
-        categoryMatch: 'Fur & Velvet Fabrics',
-      },
-      {
-        title: 'Decorative Materials',
-        slot: 'craft-decorative-materials',
-        categoryMatch: 'Decorative Materials',
-      },
-    ],
 
     customOrderNotice: {
       eyebrow: 'MADE TO ORDER',

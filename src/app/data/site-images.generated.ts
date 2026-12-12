@@ -5,10 +5,6 @@ export type SiteImageSlot =
   | 'hero'
   | 'about-fabric'
   | 'about-story'
-  | 'craft-temple-umbrellas'
-  | 'craft-chariot-decorations'
-  | 'craft-fur-velvet-fabrics'
-  | 'craft-decorative-materials'
   | 'cta-gopuram';
 
 export interface SiteImageVariant {
@@ -52,34 +48,6 @@ export const SITE_IMAGES: Record<SiteImageSlot, SiteImageEntry> = {
     "exists": false,
     "width": 1400,
     "height": 900
-  },
-  "craft-temple-umbrellas": {
-    "exists": true,
-    "webpUrl": "/generated/site/craft-temple-umbrellas.webp",
-    "fallbackUrl": "/images/site/craft-temple-umbrellas.png",
-    "width": 900,
-    "height": 675
-  },
-  "craft-chariot-decorations": {
-    "exists": true,
-    "webpUrl": "/generated/site/craft-chariot-decorations.webp",
-    "fallbackUrl": "/images/site/craft-chariot-decorations.png",
-    "width": 900,
-    "height": 675
-  },
-  "craft-fur-velvet-fabrics": {
-    "exists": true,
-    "webpUrl": "/generated/site/craft-fur-velvet-fabrics.webp",
-    "fallbackUrl": "/images/site/craft-fur-velvet-fabrics.png",
-    "width": 900,
-    "height": 675
-  },
-  "craft-decorative-materials": {
-    "exists": true,
-    "webpUrl": "/generated/site/craft-decorative-materials.webp",
-    "fallbackUrl": "/images/site/craft-decorative-materials.png",
-    "width": 900,
-    "height": 675
   },
   "cta-gopuram": {
     "exists": false,

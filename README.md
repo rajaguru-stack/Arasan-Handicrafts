@@ -1,4 +1,4 @@
-# Arasan Handicrafts (அரசன் ஹேண்டிகிராப்ஸ்)
+# Arasan Handicrafts (அரசன் ஹேண்டிஃக்ராப்ட்ஸ்)
 
 Static showcase website for **Arasan Handicrafts** — *"Quality is our uniqueness"* (*"தரம் எங்களின் தனித்துவம்"*).
 
@@ -23,7 +23,7 @@ npm run dev
 
 ## 2. Adding Editorial Site Photos (`public/images/site/`)
 
-Drop your own photos into `public/images/site/` using the filenames listed in `public/images/site/README.txt` (`hero.jpg`, `about-fabric.jpg`, `craft-temple-umbrellas.jpg`, `craft-chariot-decorations.jpg`, `craft-fur-velvet-fabrics.jpg`, `craft-decorative-materials.jpg`, `cta-gopuram.jpg`). Missing photos automatically render a built-in maroon-and-gold fallback.
+Drop your own photos into `public/images/site/` using the filenames listed in `public/images/site/README.txt` (`hero.jpg`, `about-fabric.jpg`, `about-story.jpg`, `cta-gopuram.jpg`). Missing photos automatically render a built-in maroon-and-gold fallback.
 
 ---
 
